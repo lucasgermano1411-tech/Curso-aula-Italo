@@ -34,56 +34,53 @@ while(opcao!=0){// loop principal do programa
     }
     cout <<  "\n----------------------------------------" << endl;
 
-    switch(opcao){ // estrutura de decisão para calcular o faturamento com base na opção escolhida
+    switch(opcao){ // calcula a cobranca conforme o tipo de veiculo
         case 1:
-            ticket += horas * 6;//calcula o faturamento
-            totalveiculos++;// incrementa o contador de veículos atendidos
-            if(horas>=5){
-        cout << "Voce ganhou desconto!" << endl;
-        faturamentototal += ticket *0.85;
-    cout<< "Faturamento com desconto: R$ " << ticket *0.85 << endl;
-cout<< "----------------------------------------" << endl;  }else{
-        faturamentototal += ticket;
-    cout<< "Faturamento: R$ " << faturamentototal << endl;
-cout<< "----------------------------------------" << endl;
-    }
+            ticket = horas * 6; // calcula apenas o valor desta moto
+            if(horas >= 5){
+                cout << "Voce ganhou desconto!" << endl;
+                ticket *= 0.85; // aplica 15% de desconto no ticket atual
+            }
+            faturamentototal += ticket; // soma a cobranca ao faturamento acumulado
+            totalveiculos++; // registra mais um veiculo atendido
+            cout << "Faturamento desta entrada: R$ " << ticket << endl;
+            cout << "----------------------------------------" << endl;
             break;
+
         case 2:
-            ticket += horas * 12;
-            totalveiculos++;
-            if(horas>=5){
-        cout << "Voce ganhou desconto!" << endl;
-        faturamentototal += ticket *0.85;
-        cout<< "Faturamento com desconto: R$ " << ticket *0.85 << endl;
-cout<< "----------------------------------------" << endl;}else{
-        faturamentototal += ticket;
-    cout<< "Faturamento: R$ " << faturamentototal << endl;
-cout<< "----------------------------------------" << endl;
-}
+            ticket = horas * 12; // calcula apenas o valor deste carro
+            if(horas >= 5){
+                cout << "Voce ganhou desconto!" << endl;
+                ticket *= 0.85; // aplica 15% de desconto no ticket atual
+            }
+            faturamentototal += ticket; // soma a cobranca ao faturamento acumulado
+            totalveiculos++; // registra mais um veiculo atendido
+            cout << "Faturamento desta entrada: R$ " << ticket << endl;
+            cout << "----------------------------------------" << endl;
             break;
+
         case 3:
-            ticket  += horas * 18;
-            totalveiculos++;
-            if(horas>=5){
-        cout << "Voce ganhou desconto!" << endl;
-        faturamentototal += ticket *0.85;
-        cout<< "Faturamento com desconto: R$ " << ticket *0.85 << endl;
-cout<< "----------------------------------------" << endl;}else{
-        faturamentototal += ticket;
-    cout<< "Faturamento: R$ " << faturamentototal << endl;
-cout<< "----------------------------------------" << endl;
-    }
+            ticket = horas * 18; // calcula apenas o valor desta caminhonete
+            if(horas >= 5){
+                cout << "Voce ganhou desconto!" << endl;
+                ticket *= 0.85; // aplica 15% de desconto no ticket atual
+            }
+            faturamentototal += ticket; // soma a cobranca ao faturamento acumulado
+            totalveiculos++; // registra mais um veiculo atendido
+            cout << "Faturamento desta entrada: R$ " << ticket << endl;
+            cout << "----------------------------------------" << endl;
             break;
+
         case 0:
             cout << "Saindo do programa..." << endl;
             break;
+
         default:
-            cout << "Opção invalida!" << endl;
+            cout << "Opcao invalida!" << endl;
             break;
     }
 
 }
-
     cout << "Relatorio Final do estacionamento:" << endl;
     cout << "Total de veiculos atendidos: " << totalveiculos << endl;
     cout << "Faturamento total: R$ " << faturamentototal << endl;//exibição do relatório final com o total de veículos atendidos e o faturamento total
