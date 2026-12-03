@@ -1,0 +1,25 @@
+Desafio de Hoje
+Modelar no Draw.io e implementar em C++ um módulo de auditoria que processa um lote fixo
+de vendas do dia, valida os valores e gera um relatório estatístico completo.
+Requisitos do Sistema (for + while + if/else):
+Perguntar ao operador quantas vendas serão lançadas no fechamento (int
+totalLancamentos, validando para que seja > 0).
+Utilizar um laço for de 1 até totalLancamentos para ler cada venda (float valor).
+Dentro do for, impedir valores negativos ou nulos (valor <= 0) usando um while de
+validação.
+Atualizar: o acumulador faturamentoTotal, o contador de vendas altas (valor >=
+50.00) e o registro de maiorVenda.
+Ao final, exibir o faturamento total, o ticket médio e a maior venda do dia.
+
+
+#Roteiro de Execução no VS Code (fechamento.cpp)
+Primeiro modele o fluxograma no Draw.io (app.diagrams.net) e valide o comportamento
+com um teste de mesa para 3 vendas.
+Implementação e Extensão Obrigatória:
+1 Implemente o código completo do Fechamento Diário de Caixa no VS Code, garantindo
+que o cálculo do ticket médio e a verificação da maior venda funcionem corretamente.
+2 Extensão 1 (Menor Venda): Adicione uma variável menorVenda para identificar e exibir
+também o menor valor registrado no dia. (Dica: na 1ª iteração i == 1, inicialize
+menorVenda = valor;).
+3 Extensão 2 (Meta Diária): Ao final do relatório, use if/else para verificar se o
+faturamentoTotal atingiu a meta de R$ 300,00, exibindo o status da meta.
